@@ -1,0 +1,1198 @@
+বরিশাল|Barishal|Barisal
+.বরগুনা|Barguna
+..আমতলী|Amtali
+..বামনা|Bamna
+..বরগুনা সদর|Barguna Sadar
+..বেতাগী|Betagi
+..পাথরঘাটা|Patharghata|Pathorghata
+..তালতলী|Taltali|তালতলি
+.বরিশাল|Barishal|Barisal
+..বরিশাল শহর|Barishal City
+...নথুল্লাবাদ|Nathullabad
+...রূপাতলী|Rupatali
+...সদর রোড|Sadar Road
+...বটতলা|Battala
+...চৌমাথা|Choumatha
+...কাশীপুর|Kashipur
+...আমতলার মোড়|Amtolar Mor
+...কাউনিয়া|Kaunia
+...নতুন বাজার|Natun Bazar
+...সি অ্যান্ড বি রোড|C and B Road
+...বগুড়া রোড|Bogura Road
+..আগৈলঝাড়া|Agailjhara
+..বাবুগঞ্জ|Babuganj
+..বাকেরগঞ্জ|Bakerganj
+..বানারীপাড়া|Banaripara
+..বরিশাল সদর|Barishal Sadar|Barisal Sadar
+..গৌরনদী|Gaurnadi|Gournadi
+..হিজলা|Hijla|Hizla
+..মেহেন্দিগঞ্জ|Mehendiganj
+..মুলাদী|Muladi
+..উজিরপুর|Ujirpur|Wazirpur
+..কাজিরহাট|Kazirhat
+.ভোলা|Bhola
+..ভোলা সদর|Bhola Sadar
+..বোরহানউদ্দিন|Borhanuddin
+..চরফ্যাশন|Charfasson|Charfesson
+..দৌলতখান|Daulatkhan|Doulatkhan
+..লালমোহন|Lalmohan
+..মনপুরা|Monpura|Manpura
+..তজুমদ্দিন|Tazumuddin
+..দক্ষিণ আইচা|Dakshin Aicha|South Aicha
+..দুলারহাট|Dular Hat
+..শশীভূষণ|Shashibhushan|Shashi Bhushan
+.ঝালকাঠি|Jhalokati|Jhalakati|Jhalokathi|Jhalakathi|ঝালকাঠী
+..ঝালকাঠি সদর|Jhalokati Sadar|Jhalokathi Sadar|Jhalakati Sadar|Jhalakathi Sadar
+..কাঠালিয়া|Kanthalia|Kathalia
+..নলছিটি|Nalchhity|Nalchity
+..রাজাপুর|Rajapur
+.পটুয়াখালী|Patuakhali
+..বাউফল|Bauphal
+..দশমিনা|Dashmina
+..দুমকী|Dumki|দুমকি
+..গলাচিপা|Galachipa
+..কলাপাড়া|Kalapara
+..মির্জাগঞ্জ|Mirzaganj
+..পটুয়াখালী সদর|Patuakhali Sadar
+..রাঙ্গাবালী|Rangabali
+..মহিপুর|Mohipur|Mahipur
+.পিরোজপুর|Pirojpur
+..ভান্ডারিয়া|Bhandaria
+..কাউখালী|Kawkhali
+..মঠবাড়িয়া|Mathbaria|মঠবাড়ীয়া
+..নাজিরপুর|Nazirpur
+..নেছারাবাদ|Nesarabad|Swarupkathi|Swarupkati|স্বরূপকাঠি
+..পিরোজপুর সদর|Pirojpur Sadar
+..জিয়ানগর|Zianagar|Indurkani|ইন্দুরকানী
+চট্টগ্রাম|Chattogram|Chittagong|Chatgaon
+.বান্দরবান|Bandarban
+..আলীকদম|Alikadam
+..বান্দরবান সদর|Bandarban Sadar
+..লামা|Lama
+..নাইক্ষ্যংছড়ি|Naikkhongchhari|Naikhongchhari
+..রোয়াংছড়ি|Rowangchhari
+..রুমা|Ruma
+..থানচি|Thanchi
+.ব্রাহ্মণবাড়িয়া|Brahmanbaria|B. Baria
+..আখাউড়া|Akhaura
+..আশুগঞ্জ|Ashuganj
+..বাঞ্ছারামপুর|Banchharampur|Bancharampur
+..বিজয়নগর|Bijoynagar
+..ব্রাহ্মণবাড়িয়া সদর|Brahmanbaria Sadar|B. Baria Sadar
+..কসবা|Kasba
+..নবীনগর|Nabinagar
+..নাসিরনগর|Nasirnagar
+..সরাইল|Sarail
+.চাঁদপুর|Chandpur
+..চাঁদপুর সদর|Chandpur Sadar
+..ফরিদগঞ্জ|Faridganj|Faridgonj
+..হাইমচর|Haimchar
+..হাজীগঞ্জ|Hajiganj|Haziganj
+..কচুয়া|Kachua
+..মতলব দক্ষিণ|Matlab Dakshin|Matlab Dakkhin|Matlab South
+..মতলব উত্তর|Matlab Uttar
+..শাহরাস্তি|Shahrasti
+.চট্টগ্রাম|Chattogram|Chittagong|Ctg|Chatgaon
+..কোতোয়ালী|Kotwali
+...আন্দরকিল্লা|Anderkilla
+...জামালখান|Jamal Khan
+...নিউ মার্কেট|New Market
+...রিয়াজউদ্দিন বাজার|Reazuddin Bazar
+...কাজীর দেউড়ি|Kazir Dewri
+...ফিরিঙ্গি বাজার|Firingi Bazar
+..চকবাজার|Chawkbazar
+...চট্টেশ্বরী রোড|Chatteshwari Road
+...কাপাসগোলা|Kapasgola
+...বাদুরতলা|Badurtola
+..পাঁচলাইশ|Panchlaish
+...জিইসি|GEC
+...মুরাদপুর|Muradpur
+...প্রবর্তক মোড়|Probartak Mor
+...ও আর নিজাম রোড|OR Nizam Road
+...কাতালগঞ্জ|Katalganj
+...শুলকবহর|Sulakbahar
+...নাসিরাবাদ|Nasirabad
+...ষোলশহর|Sholoshahar
+..খুলশী|Khulshi
+...দক্ষিণ খুলশী|South Khulshi
+...উত্তর খুলশী|North Khulshi
+...জাকির হোসেন রোড|Zakir Hossain Road
+...লালখান বাজার|Lalkhan Bazar
+...টাইগারপাস|Tigerpass
+..বায়েজিদ|Bayezid|Bayazid Bostami
+...অক্সিজেন|Oxygen
+...শেরশাহ|Sher Shah
+...রউফাবাদ|Roufabad
+..চান্দগাঁও|Chandgaon
+...চান্দগাঁও আবাসিক|Chandgaon Residential Area
+...বহদ্দারহাট|Bahaddarhat
+...মোহরা|Mohra
+...কাপ্তাই রাস্তার মাথা|Kaptai Rastar Matha
+..বাকলিয়া|Bakalia
+...কল্পলোক আবাসিক|Kalpolok Residential Area
+...রাহাত্তারপুল|Rahattarpul
+..হালিশহর|Halishahar
+...হালিশহর হাউজিং এস্টেট|Halishahar Housing Estate
+...বড়পোল|Boropole
+...নয়াবাজার|Noyabazar
+..আগ্রাবাদ|Agrabad
+...সিডিএ আবাসিক|CDA Residential Area
+...গোসাইলডাঙ্গা|Gosaildanga
+...এক্সেস রোড|Access Road
+...হাজীপাড়া|Hajipara
+...ব্যাপারীপাড়া|Baparipara
+..ডবলমুরিং|Double Mooring
+...দেওয়ানহাট|Dewanhat
+...চৌমুহনী|Chowmuhani
+...মনসুরাবাদ|Mansurabad
+...মোগলটুলী|Mogoltuli
+..আকবর শাহ|Akbar Shah
+...ফিরোজশাহ কলোনি|Firozshah Colony
+...কর্নেল হাট|Colonel Hat
+...বিশ্ব কলোনি|Bishwa Colony
+..পাহাড়তলী|Pahartali
+...সাগরিকা|Sagorika
+...অলংকার মোড়|Alankar Mor
+...এ কে খান|AK Khan
+..বন্দর|Bandar
+...নিমতলা|Nimtola
+...সল্টগোলা|Saltgola
+..ইপিজেড|EPZ
+...সিইপিজেড|CEPZ
+...বন্দরটিলা|Bandartila
+..পতেঙ্গা|Patenga
+...কাঠগড়|Kathgor
+...স্টিল মিল|Steel Mill
+..সদরঘাট|Sadarghat
+...মাদারবাড়ী|Madarbari
+...আইস ফ্যাক্টরি রোড|Ice Factory Road
+...নালাপাড়া|Nalapara
+..আনোয়ারা|Anwara
+..বাঁশখালী|Banshkhali
+..বোয়ালখালী|Boalkhali
+..চন্দনাইশ|Chandanaish
+..ফটিকছড়ি|Fatikchhari
+..ফটিকছড়ি উত্তর|Fatikchhari North|Fatikchhari Uttar|North Fatikchhari
+..হাটহাজারী|Hathazari
+..কর্ণফুলী|Karnaphuli|Karnafuli
+..লোহাগাড়া|Lohagara
+..মীরসরাই|Mirsarai|Mirsharai
+..পটিয়া|Patiya
+..রাঙ্গুনিয়া|Rangunia
+..রাউজান|Raozan
+..সন্দ্বীপ|Sandwip
+..সাতকানিয়া|Satkania
+..সীতাকুণ্ড|Sitakunda|সীতাকুন্ড
+..জোরারগঞ্জ|Jorarganj|Zorarganj
+..দক্ষিণ রাঙ্গুনিয়া|South Rangunia|Dakshin Rangunia
+.কুমিল্লা|Cumilla|Comilla
+..কুমিল্লা শহর|Cumilla City
+...কান্দিরপাড়|Kandirpar
+...রাজগঞ্জ|Rajganj
+...চকবাজার|Chawkbazar
+...টমছম ব্রিজ|Tomsom Bridge
+...শাসনগাছা|Shasongacha
+...ঝাউতলা|Jhautola
+...বাগিচাগাঁও|Bagichagaon
+...ধর্মসাগর পাড়|Dharmasagar Par
+...রেসকোর্স|Race Course
+...কোটবাড়ী|Kotbari
+...পদুয়ার বাজার|Paduar Bazar
+...ঠাকুরপাড়া|Thakurpara
+...অশোকতলা|Ashoktola
+..বাঙ্গরা|Bangra|Bangara
+..বরুড়া|Barura
+..ব্রাহ্মণপাড়া|Brahmanpara
+..বুড়িচং|Burichang
+..চান্দিনা|Chandina
+..চৌদ্দগ্রাম|Chauddagram
+..কুমিল্লা আদর্শ সদর|Cumilla Adarsha Sadar|Adarsha Sadar|Comilla Adarsha Sadar|Comilla Sadar|Cumilla Sadar|আদর্শ সদর
+..কুমিল্লা সদর দক্ষিণ|Cumilla Sadar Dakshin|Sadar Dakkhin|Sadar South|Comilla Sadar Dakshin|Cumilla Sadar South|Comilla Sadar South|সদর দক্ষিণ
+..দাউদকান্দি|Daudkandi
+..দেবিদ্বার|Debidwar|দেবীদ্বার
+..হোমনা|Homna
+..লাকসাম|Laksam
+..লালমাই|Lalmai
+..মনোহরগঞ্জ|Manoharganj|Monohorgonj|Monohargonj
+..মেঘনা|Meghna
+..মুরাদনগর|Muradnagar
+..নাঙ্গলকোট|Nangalkot
+..তিতাস|Titas
+.কক্সবাজার|Cox's Bazar|Coxs Bazar|Coxsbazar
+..কক্সবাজার শহর|Coxs Bazar City
+...কলাতলী|Kolatoli
+...সুগন্ধা পয়েন্ট|Sugandha Point
+...লাবণী পয়েন্ট|Laboni Point
+...বাহারছড়া|Baharchhara
+...ঝাউতলা|Jhautola
+...টেকপাড়া|Tekpara
+..চকরিয়া|Chakaria
+..কক্সবাজার সদর|Cox's Bazar Sadar
+..ঈদগাঁও|Eidgaon
+..কুতুবদিয়া|Kutubdia
+..মহেশখালী|Maheshkhali|Moheshkhali
+..মাতামুহুরী|Matamuhuri
+..পেকুয়া|Pekua
+..রামু|Ramu
+..টেকনাফ|Teknaf
+..উখিয়া|Ukhia|Ukhiya
+..মাতারবাড়ী|Matarbari
+.ফেনী|Feni
+..ছাগলনাইয়া|Chhagalnaiya
+..দাগনভূঞা|Daganbhuiyan
+..ফেনী সদর|Feni Sadar
+..ফুলগাজী|Fulgazi
+..পরশুরাম|Parashuram|Parshuram
+..সোনাগাজী|Sonagazi
+.খাগড়াছড়ি|Khagrachhari|Khagrachari
+..দীঘিনালা|Dighinala|দিঘীনালা
+..গুইমারা|Guimara
+..খাগড়াছড়ি সদর|Khagrachhari Sadar|Khagrachari Sadar
+..লক্ষ্মীছড়ি|Lakkhichhari|লক্ষীছড়ি|Laxmichhari
+..মহালছড়ি|Mahalchhari|Mohalchari
+..মানিকছড়ি|Manikchhari|Manikchari
+..মাটিরাঙ্গা|Matiranga
+..পানছড়ি|Panchhari|Panchari
+..রামগড়|Ramgarh
+.লক্ষ্মীপুর|Lakshmipur|Laxmipur|Lakshipur
+..চন্দ্রগঞ্জ|Chandraganj
+..কমলনগর|Kamalnagar
+..লক্ষ্মীপুর সদর|Lakshmipur Sadar|Laxmipur Sadar|Lakshipur Sadar
+..রায়পুর|Raipur
+..রামগঞ্জ|Ramganj
+..রামগতি|Ramgati
+.নোয়াখালী|Noakhali
+..বেগমগঞ্জ|Begumganj
+..চাটখিল|Chatkhil
+..কোম্পানীগঞ্জ|Companiganj
+..হাতিয়া|Hatiya|Hatia
+..কবিরহাট|Kabirhat
+..নোয়াখালী সদর|Noakhali Sadar
+..সেনবাগ|Senbag|Senbagh|Senbug
+..সোনাইমুড়ী|Sonaimuri|সোনাইমুড়ি
+..সুবর্ণচর|Subarnachar
+..ভাসানচর|Bhasan Char
+.রাঙ্গামাটি|Rangamati|রাঙামাটি
+..বাঘাইছড়ি|Baghaichhari|Baghaichari
+..বরকল|Barkal
+..বিলাইছড়ি|Belaichhari|Belaichari
+..জুরাছড়ি|Jurachhari|Juraichhari|Juraichari
+..কাপ্তাই|Kaptai
+..কাউখালী|Kawkhali
+..লংগদু|Langadu
+..নানিয়ারচর|Naniarchar
+..রাজস্থলী|Rajasthali
+..রাঙ্গামাটি সদর|Rangamati Sadar
+..চন্দ্রঘোনা|Chandraghona
+..সাজেক|Sajek
+ঢাকা|Dhaka|Dacca
+.ঢাকা|Dhaka|Dacca
+..মিরপুর|Mirpur
+...মিরপুর ১|Mirpur 1|সেকশন ১
+...মিরপুর ২|Mirpur 2|সেকশন ২
+...মিরপুর ৬|Mirpur 6|সেকশন ৬
+...মিরপুর ৭|Mirpur 7|সেকশন ৭
+...মিরপুর ১০|Mirpur 10|সেকশন ১০
+...মিরপুর ১১|Mirpur 11|সেকশন ১১
+...মিরপুর ১২|Mirpur 12|সেকশন ১২
+...মিরপুর ১৩|Mirpur 13|সেকশন ১৩
+...মিরপুর ১৪|Mirpur 14|সেকশন ১৪
+...পল্লবী|Pallabi
+...রূপনগর|Rupnagar
+...শাহ আলী|Shah Ali
+...দারুস সালাম|Darus Salam
+...ভাষানটেক|Bhashantek
+...কাজীপাড়া|Kazipara
+...শেওড়াপাড়া|Shewrapara
+...টোলারবাগ|Tolarbag
+...পাইকপাড়া|Paikpara
+...পীরেরবাগ|Pirerbag
+...মণিপুর|Monipur
+...কল্যাণপুর|Kallyanpur
+...গাবতলী|Gabtoli
+...কালশী|Kalshi
+...মিরপুর ডিওএইচএস|Mirpur DOHS
+...আনসার ক্যাম্প|Ansar Camp
+...মাজার রোড|Mazar Road
+...ইস্টার্ন হাউজিং|Eastern Housing
+..কাফরুল|Kafrul
+...ইব্রাহিমপুর|Ibrahimpur
+...কচুক্ষেত|Kochukhet
+...সেনপাড়া|Senpara
+..উত্তরা|Uttara
+...উত্তরা সেক্টর ১|Uttara Sector 1
+...উত্তরা সেক্টর ২|Uttara Sector 2
+...উত্তরা সেক্টর ৩|Uttara Sector 3
+...উত্তরা সেক্টর ৪|Uttara Sector 4
+...উত্তরা সেক্টর ৫|Uttara Sector 5
+...উত্তরা সেক্টর ৬|Uttara Sector 6
+...উত্তরা সেক্টর ৭|Uttara Sector 7
+...উত্তরা সেক্টর ৮|Uttara Sector 8
+...উত্তরা সেক্টর ৯|Uttara Sector 9
+...উত্তরা সেক্টর ১০|Uttara Sector 10
+...উত্তরা সেক্টর ১১|Uttara Sector 11
+...উত্তরা সেক্টর ১২|Uttara Sector 12
+...উত্তরা সেক্টর ১৩|Uttara Sector 13
+...উত্তরা সেক্টর ১৪|Uttara Sector 14
+...উত্তরা সেক্টর ১৫|Uttara Sector 15
+...উত্তরা সেক্টর ১৬|Uttara Sector 16
+...উত্তরা সেক্টর ১৭|Uttara Sector 17
+...উত্তরা সেক্টর ১৮|Uttara Sector 18
+...আজমপুর|Azampur
+...আব্দুল্লাহপুর|Abdullahpur
+...বিমানবন্দর|Airport
+...হাউজ বিল্ডিং|House Building
+...জসীমউদ্দীন|Jasimuddin
+..মোহাম্মদপুর|Mohammadpur
+...তাজমহল রোড|Tajmahal Road
+...নূরজাহান রোড|Nurjahan Road
+...বাবর রোড|Babar Road
+...হুমায়ুন রোড|Humayun Road
+...ইকবাল রোড|Iqbal Road
+...আওরঙ্গজেব রোড|Aurangzeb Road
+...লালমাটিয়া|Lalmatia
+...বছিলা|Bosila
+...মোহাম্মদিয়া হাউজিং|Mohammadia Housing
+...চাঁদ উদ্যান|Chad Uddan
+...ঢাকা উদ্যান|Dhaka Uddan
+...নবীনগর হাউজিং|Nabinagar Housing
+...কাটাসুর|Katasur
+...রায়েরবাজার|Rayer Bazar
+...টাউন হল|Town Hall
+...আসাদ গেট|Asad Gate
+..আদাবর|Adabor
+...শেখেরটেক|Shekhertek
+...বায়তুল আমান হাউজিং|Baitul Aman Housing
+...মনসুরাবাদ|Mansurabad
+...সুনিবিড় হাউজিং|Sunibir Housing
+...রিং রোড|Ring Road
+..শ্যামলী|Shyamoli
+..আগারগাঁও|Agargaon
+...শেরে বাংলা নগর|Sher-e-Bangla Nagar
+...তালতলা, আগারগাঁও|Taltola Agargaon
+...পশ্চিম আগারগাঁও|West Agargaon
+..ধানমন্ডি|Dhanmondi
+...জিগাতলা|Jigatola|ঝিগাতলা
+...শংকর|Shankar
+...সোবহানবাগ|Sobhanbag
+...ধানমন্ডি ১৫|Dhanmondi 15
+...ধানমন্ডি ২৭|Dhanmondi 27
+...ধানমন্ডি ৩২|Dhanmondi 32
+...সাত মসজিদ রোড|Satmasjid Road
+...সায়েন্স ল্যাব|Science Lab
+..কলাবাগান|Kalabagan
+...কাঁঠালবাগান|Kathalbagan
+...পান্থপথ|Panthapath
+...গ্রিন রোড|Green Road
+...শুক্রাবাদ|Shukrabad
+...ক্রিসেন্ট রোড|Crescent Road
+...ভূতের গলি|Bhuter Goli
+..নিউ মার্কেট|New Market
+...এলিফ্যান্ট রোড|Elephant Road
+...নীলক্ষেত|Nilkhet
+..হাজারীবাগ|Hazaribagh
+...ট্যানারি মোড়|Tannery Mor
+...গজমহল|Gajmahal
+...মনেশ্বর রোড|Moneshwar Road
+...এনায়েতগঞ্জ|Enayetganj
+..আজিমপুর|Azimpur
+..লালবাগ|Lalbagh
+...শহীদনগর|Shahid Nagar
+...ইসলামবাগ|Islambag
+...পোস্তা|Posta
+...কেল্লার মোড়|Kellar Mor
+..কামরাঙ্গীরচর|Kamrangirchar
+..পুরান ঢাকা|Old Dhaka|Puran Dhaka
+...বংশাল|Bangshal
+...চকবাজার|Chawkbazar
+...কোতোয়ালী|Kotwali
+...সূত্রাপুর|Sutrapur
+...গেন্ডারিয়া|Gendaria
+...লক্ষ্মীবাজার|Laxmibazar
+...সদরঘাট|Sadarghat
+...নাজিরাবাজার|Nazira Bazar
+...আরমানিটোলা|Armanitola
+...ইসলামপুর|Islampur
+...তাঁতীবাজার|Tatibazar
+...শাঁখারীবাজার|Shakhari Bazar
+...বাংলাবাজার|Banglabazar
+...নারিন্দা|Narinda
+...ফরাশগঞ্জ|Farashganj
+...সিদ্দিক বাজার|Siddique Bazar
+...নবাবপুর|Nawabpur
+..ওয়ারী|Wari
+...টিকাটুলী|Tikatuli
+...হাটখোলা|Hatkhola
+...গোপীবাগ|Gopibag
+...র‍্যাংকিন স্ট্রিট|Rankin Street
+..মতিঝিল|Motijheel
+...আরামবাগ|Arambag
+...ফকিরাপুল|Fakirapool
+...কমলাপুর|Kamalapur
+...দিলকুশা|Dilkusha
+...এজিবি কলোনি|AGB Colony
+..পল্টন|Paltan
+...পুরানা পল্টন|Purana Paltan
+...নয়া পল্টন|Naya Paltan
+...সেগুনবাগিচা|Segunbagicha
+...বিজয়নগর|Bijoynagar
+...কাকরাইল|Kakrail
+..রমনা|Ramna
+...মগবাজার|Moghbazar
+...শান্তিনগর|Shantinagar
+...সিদ্ধেশ্বরী|Siddheswari
+...বেইলি রোড|Bailey Road
+...ইস্কাটন|Eskaton
+...মৌচাক|Mouchak
+..মালিবাগ|Malibagh
+...চৌধুরীপাড়া|Chowdhurypara
+...গুলবাগ|Gulbag
+..শাহজাহানপুর|Shahjahanpur
+...রাজারবাগ|Rajarbag
+...শান্তিবাগ|Shantibag
+...শহীদবাগ|Shahidbag
+..শাহবাগ|Shahbagh
+...পরীবাগ|Paribag
+...হাতিরপুল|Hatirpool
+...কাটাবন|Katabon
+...ঢাকা বিশ্ববিদ্যালয় এলাকা|Dhaka University Area
+..খিলগাঁও|Khilgaon
+...তালতলা, খিলগাঁও|Taltola Khilgaon
+...গোড়ান|Goran
+...তিলপাপাড়া|Tilpapara
+...সিপাহীবাগ|Sipahibag
+...মেরাদিয়া|Meradia
+...নন্দীপাড়া|Nandipara
+...ভূঁইয়াপাড়া|Bhuiyapara
+...দক্ষিণ বনশ্রী|South Banasree
+..সবুজবাগ|Sabujbagh
+...বাসাবো|Basabo
+...মাদারটেক|Madartek
+...কদমতলা|Kadamtola
+...আহমেদবাগ|Ahmedbag
+..মুগদা|Mugda
+...মান্ডা|Manda
+...মানিকনগর|Maniknagar
+..রামপুরা|Rampura
+...পূর্ব রামপুরা|East Rampura
+...পশ্চিম রামপুরা|West Rampura
+...উলন রোড|Ulon Road
+...মহানগর হাউজিং|Mohanagar Housing
+...ওয়াপদা রোড|Wapda Road
+..বনশ্রী|Banasree
+...বনশ্রী ব্লক এ|Banasree Block A
+...বনশ্রী ব্লক বি|Banasree Block B
+...বনশ্রী ব্লক সি|Banasree Block C
+...বনশ্রী ব্লক ডি|Banasree Block D
+...বনশ্রী ব্লক ই|Banasree Block E
+...বনশ্রী ব্লক এফ|Banasree Block F
+...বনশ্রী ব্লক জি|Banasree Block G
+...বনশ্রী ব্লক এইচ|Banasree Block H
+...বনশ্রী ব্লক আই|Banasree Block I
+...বনশ্রী ব্লক জে|Banasree Block J
+...বনশ্রী ব্লক কে|Banasree Block K
+...বনশ্রী ব্লক এল|Banasree Block L
+...বনশ্রী ব্লক এম|Banasree Block M
+..আফতাবনগর|Aftabnagar
+..হাতিরঝিল|Hatirjheel
+...মধুবাগ|Madhubag
+...মীরবাগ|Mirbag
+...নয়াটোলা|Nayatola
+..বাড্ডা|Badda
+...উত্তর বাড্ডা|North Badda
+...মধ্য বাড্ডা|Middle Badda
+...দক্ষিণ বাড্ডা|South Badda
+...মেরুল বাড্ডা|Merul Badda
+...শাহজাদপুর|Shahjadpur
+...সাতারকুল|Satarkul
+...আনন্দনগর|Anandanagar
+..ভাটারা|Vatara
+...নতুন বাজার|Notun Bazar
+...নর্দা|Nadda
+...কুড়িল|Kuril
+...জোয়ারসাহারা|Joar Sahara
+...সাঈদনগর|Sayeednagar
+...নূরের চালা|Nurer Chala
+..বসুন্ধরা|Bashundhara
+...বসুন্ধরা ব্লক এ|Bashundhara Block A
+...বসুন্ধরা ব্লক বি|Bashundhara Block B
+...বসুন্ধরা ব্লক সি|Bashundhara Block C
+...বসুন্ধরা ব্লক ডি|Bashundhara Block D
+...বসুন্ধরা ব্লক ই|Bashundhara Block E
+...বসুন্ধরা ব্লক এফ|Bashundhara Block F
+...বসুন্ধরা ব্লক জি|Bashundhara Block G
+...বসুন্ধরা ব্লক এইচ|Bashundhara Block H
+...বসুন্ধরা ব্লক আই|Bashundhara Block I
+...বসুন্ধরা ব্লক জে|Bashundhara Block J
+...বসুন্ধরা ব্লক কে|Bashundhara Block K
+...বসুন্ধরা ব্লক এল|Bashundhara Block L
+...বসুন্ধরা ব্লক এম|Bashundhara Block M
+...বসুন্ধরা ব্লক এন|Bashundhara Block N
+..গুলশান|Gulshan
+...গুলশান ১|Gulshan 1
+...গুলশান ২|Gulshan 2
+...নিকেতন|Niketon
+...কালাচাঁদপুর|Kalachandpur
+..বারিধারা|Baridhara
+...বারিধারা ডিপ্লোম্যাটিক জোন|Baridhara Diplomatic Zone
+...বারিধারা জে ব্লক|Baridhara J Block
+...বারিধারা ডিওএইচএস|Baridhara DOHS
+..বনানী|Banani
+...বনানী ডিওএইচএস|Banani DOHS
+...চেয়ারম্যান বাড়ি|Chairman Bari
+..মহাখালী|Mohakhali
+...মহাখালী ডিওএইচএস|Mohakhali DOHS
+...ওয়ারলেস গেট|Wireless Gate
+...আমতলী|Amtoli
+..তেজগাঁও|Tejgaon
+...ফার্মগেট|Farmgate
+...তেজকুনিপাড়া|Tejkunipara
+...তেজতুরী বাজার|Tejturi Bazar
+...মণিপুরীপাড়া|Monipuripara
+...ইন্দিরা রোড|Indira Road
+...পূর্ব রাজাবাজার|East Raja Bazar
+...পশ্চিম রাজাবাজার|West Raja Bazar
+...কারওয়ান বাজার|Karwan Bazar
+...নাখালপাড়া|Nakhalpara
+...তেজগাঁও শিল্পাঞ্চল|Tejgaon Industrial Area
+...বেগুনবাড়ি|Begunbari
+...সাত রাস্তা|Satrasta
+..ক্যান্টনমেন্ট|Cantonment
+...মাটিকাটা|Matikata
+...মানিকদি|Manikdi
+...বালুঘাট|Balughat
+...ইসিবি চত্বর|ECB Chattar
+..খিলক্ষেত|Khilkhet
+...নিকুঞ্জ ১|Nikunja 1
+...নিকুঞ্জ ২|Nikunja 2
+...কুড়াতলী|Kuratoli
+...লেক সিটি কনকর্ড|Lake City Concord
+...নামাপাড়া|Namapara
+..দক্ষিণখান|Dakshinkhan
+...আশকোনা|Ashkona
+...কাওলা|Kawla
+...ফায়দাবাদ|Faydabad
+...মোল্লারটেক|Mollartek
+...প্রেমবাগান|Prembagan
+..উত্তরখান|Uttarkhan
+...ময়নারটেক|Moynartek
+...মাস্টারপাড়া|Masterpara
+..তুরাগ|Turag
+...কামারপাড়া|Kamarpara
+...দিয়াবাড়ি|Diabari
+...ধউর|Dhour
+...রানাভোলা|Ranavola
+..যাত্রাবাড়ী|Jatrabari
+...শনির আখড়া|Shonir Akhra
+...কাজলা|Kajla
+...ধলপুর|Dholpur
+...মীর হাজীরবাগ|Mir Hazirbag
+...দনিয়া|Donia
+...সায়েদাবাদ|Sayedabad
+...গোলাপবাগ|Golapbag
+...মাতুয়াইল|Matuail
+..ডেমরা|Demra
+...সারুলিয়া|Sarulia
+...কোনাপাড়া|Konapara
+...স্টাফ কোয়ার্টার|Staff Quarter
+...বাঁশেরপুল|Basherpul
+..কদমতলী|Kadamtali
+...রায়েরবাগ|Rayerbag
+...মুরাদপুর|Muradpur
+...মেরাজনগর|Merajnagar
+..শ্যামপুর|Shyampur
+...জুরাইন|Jurain
+...পোস্তগোলা|Postogola
+...ফরিদাবাদ|Faridabad
+..সাভার|Savar
+...হেমায়েতপুর|Hemayetpur
+...আমিনবাজার|Aminbazar
+...জাহাঙ্গীরনগর বিশ্ববিদ্যালয় এলাকা|Jahangirnagar University Area
+...নবীনগর|Nabinagar
+...রেডিও কলোনি|Radio Colony
+...ব্যাংক টাউন|Bank Town
+...রাজাশন|Rajashon
+...বিরুলিয়া|Birulia
+..আশুলিয়া|Ashulia
+...জিরাবো|Zirabo
+...জামগড়া|Jamgora
+...বাইপাইল|Baipail
+...ডিইপিজেড|DEPZ
+..কেরানীগঞ্জ|Keraniganj
+...জিঞ্জিরা|Zinzira
+...আঁটি বাজার|Ati Bazar
+...হাসনাবাদ|Hasnabad
+...শুভাঢ্যা|Shubhadya
+...কালিন্দী|Kalindi
+...ঝিলমিল|Jhilmil
+...দক্ষিণ কেরানীগঞ্জ|South Keraniganj
+..ধামরাই|Dhamrai
+..দোহার|Dohar
+..নবাবগঞ্জ|Nawabganj
+..দক্ষিণ কেরানীগঞ্জ|South Keraniganj|Dakshin Keraniganj
+.ফরিদপুর|Faridpur
+..আলফাডাঙ্গা|Alfadanga
+..ভাঙ্গা|Bhanga
+..বোয়ালমারী|Boalmari
+..চরভদ্রাসন|Char Bhadrasan
+..ফরিদপুর সদর|Faridpur Sadar
+..মধুখালী|Madhukhali
+..নগরকান্দা|Nagarkanda
+..সদরপুর|Sadarpur
+..সালথা|Saltha
+.গাজীপুর|Gazipur
+..গাজীপুর শহর|Gazipur City
+...চৌরাস্তা|Chowrasta
+...জয়দেবপুর|Joydebpur
+...বোর্ড বাজার|Board Bazar
+...কোনাবাড়ী|Konabari
+...কাশিমপুর|Kashimpur
+...বাসন|Bason
+...গাছা|Gacha
+...পূবাইল|Pubail
+...ভোগড়া|Bhogra
+...শিববাড়ী|Shibbari
+...সালনা|Salna
+..টঙ্গী|Tongi
+...টঙ্গী বাজার|Tongi Bazar
+...টঙ্গী কলেজ গেট|Tongi College Gate
+...চেরাগ আলী|Cherag Ali
+...টঙ্গী স্টেশন রোড|Tongi Station Road
+...আউচপাড়া|Auchpara
+...এরশাদনগর|Ershadnagar
+..গাজীপুর সদর|Gazipur Sadar
+..কালিয়াকৈর|Kaliakair
+..কালীগঞ্জ|Kaliganj
+..কাপাসিয়া|Kapasia
+..শ্রীপুর|Sreepur
+.গোপালগঞ্জ|Gopalganj
+..গোপালগঞ্জ সদর|Gopalganj Sadar
+..কাশিয়ানী|Kashiani
+..কোটালীপাড়া|Kotalipara
+..মুকসুদপুর|Muksudpur
+..টুঙ্গিপাড়া|Tungipara|টুংগীপাড়া
+.কিশোরগঞ্জ|Kishoreganj|Kishorganj
+..অষ্টগ্রাম|Austagram
+..বাজিতপুর|Bajitpur
+..ভৈরব|Bhairab
+..হোসেনপুর|Hossainpur
+..ইটনা|Itna
+..করিমগঞ্জ|Karimganj|Karimgonj
+..কটিয়াদী|Katiadi
+..কিশোরগঞ্জ সদর|Kishoreganj Sadar|Kishorganj Sadar
+..কুলিয়ারচর|Kuliarchar
+..মিঠামইন|Mithamain|Mithamoin
+..নিকলী|Nikli
+..পাকুন্দিয়া|Pakundia
+..তাড়াইল|Tarail
+.মাদারীপুর|Madaripur
+..ডাসার|Dasar
+..কালকিনি|Kalkini
+..মাদারীপুর সদর|Madaripur Sadar
+..রাজৈর|Rajoir
+..শিবচর|Shibchar
+.মানিকগঞ্জ|Manikganj
+..দৌলতপুর|Daulatpur
+..ঘিওর|Ghior
+..হরিরামপুর|Harirampur
+..মানিকগঞ্জ সদর|Manikganj Sadar
+..সাটুরিয়া|Saturia
+..শিবালয়|Shibalay|Shivalaya|Shibaloy
+..সিংগাইর|Singair
+.মুন্সীগঞ্জ|Munshiganj|Munshigonj|মুন্সিগঞ্জ
+..গজারিয়া|Gazaria|Gajaria
+..লৌহজং|Louhajang|Louhajanj
+..মুন্সীগঞ্জ সদর|Munshiganj Sadar|মুন্সিগঞ্জ সদর|Munshigonj Sadar
+..সিরাজদিখান|Sirajdikhan
+..শ্রীনগর|Sreenagar
+..টংগিবাড়ী|Tongibari|টংগীবাড়ি
+..পদ্মা সেতু উত্তর|Padma Setu North|Padma Setu Uttar
+.নারায়ণগঞ্জ|Narayanganj|Narayangonj
+..নারায়ণগঞ্জ শহর|Narayanganj City
+...চাষাঢ়া|Chashara
+...নিতাইগঞ্জ|Nitaiganj
+...আমলাপাড়া|Amlapara
+...খানপুর|Khanpur
+...জামতলা|Jamtola
+...দেওভোগ|Deobhog
+...মাসদাইর|Masdair
+...টানবাজার|Tanbazar
+..ফতুল্লা|Fatullah
+...পাগলা|Pagla
+...সাইনবোর্ড|Signboard
+...ভুইগড়|Bhuigar
+...পঞ্চবটী|Panchabati
+...সস্তাপুর|Sastapur
+..সিদ্ধিরগঞ্জ|Siddhirganj
+...চিটাগাং রোড|Chittagong Road
+...সানারপাড়|Sanarpar
+...জালকুড়ি|Jalkuri
+...হীরাঝিল|Hirajheel
+...আদমজী|Adamjee
+..আড়াইহাজার|Araihazar
+..বন্দর|Bandar
+..নারায়ণগঞ্জ সদর|Narayanganj Sadar|নারায়নগঞ্জ সদর|Narayangonj Sadar
+..রূপগঞ্জ|Rupganj
+..সোনারগাঁ|Sonargaon|সোনারগাঁও
+.নরসিংদী|Narsingdi|Narshingdi
+..বেলাবো|Belabo
+..মনোহরদী|Manohardi|Monohardi
+..নরসিংদী সদর|Narsingdi Sadar|Narshingdi Sadar
+..পলাশ|Palash
+..রায়পুরা|Raipura
+..শিবপুর|Shibpur
+..মাধবদী|Madhabdi
+.রাজবাড়ী|Rajbari
+..বালিয়াকান্দি|Baliakandi
+..গোয়ালন্দ|Goalanda
+..কালুখালী|Kalukhali
+..পাংশা|Pangsha|Pangsa
+..রাজবাড়ী সদর|Rajbari Sadar
+.শরীয়তপুর|Shariatpur
+..ভেদরগঞ্জ|Bhedarganj
+..ডামুড্যা|Damudya
+..গোসাইরহাট|Gosairhat
+..নড়িয়া|Naria
+..শরীয়তপুর সদর|Shariatpur Sadar|শরিয়তপুর সদর
+..জাজিরা|Zajira
+..পদ্মা সেতু দক্ষিণ|Padma Setu South|Padma Setu Dakshin
+..সখিপুর|Sakhipur|Shakhipur
+.টাঙ্গাইল|Tangail
+..বাসাইল|Basail
+..ভূঞাপুর|Bhuanpur|Bhuapur|ভুয়াপুর
+..দেলদুয়ার|Delduar
+..ধনবাড়ী|Dhanbari
+..ঘাটাইল|Ghatail
+..গোপালপুর|Gopalpur
+..কালিহাতী|Kalihati
+..মধুপুর|Madhupur
+..মির্জাপুর|Mirzapur
+..নাগরপুর|Nagarpur
+..সখিপুর|Sakhipur
+..টাঙ্গাইল সদর|Tangail Sadar
+..যমুনা সেতু পূর্ব|Jamuna Setu East|Jamuna Setu Purba
+খুলনা|Khulna
+.বাগেরহাট|Bagerhat
+..বাগেরহাট সদর|Bagerhat Sadar
+..চিতলমারী|Chitalmari
+..ফকিরহাট|Fakirhat
+..কচুয়া|Kachua
+..মোল্লাহাট|Mollahat
+..মোংলা|Mongla
+..মোড়েলগঞ্জ|Morelganj|Morrelganj|মোরেলগঞ্জ
+..রামপাল|Rampal
+..শরণখোলা|Sharankhola|Sarankhola
+.চুয়াডাঙ্গা|Chuadanga
+..আলমডাঙ্গা|Alamdanga
+..চুয়াডাঙ্গা সদর|Chuadanga Sadar
+..দামুড়হুদা|Damurhuda
+..জীবননগর|Jibannagar
+..দর্শনা|Darshana
+.যশোর|Jashore|Jessore|Joshor
+..যশোর শহর|Jashore City
+...দড়াটানা|Doratana
+...চাঁচড়া|Chachra
+...পালবাড়ী|Palbari
+...নিউ মার্কেট|New Market
+...ধর্মতলা|Dharmatola
+...আরবপুর|Arabpur
+...উপশহর|Uposhohor
+...রেলগেট|Railgate
+...বেজপাড়া|Bejpara
+...পুরাতন কসবা|Puraton Kasba
+..অভয়নগর|Abhaynagar
+..বাঘারপাড়া|Bagharpara|Bagherpara
+..চৌগাছা|Chaugachha|Chougachha
+..যশোর সদর|Jashore Sadar|Jessore Sadar|Joshor Sadar
+..ঝিকরগাছা|Jhikargachha|Jhikargacha
+..কেশবপুর|Keshabpur
+..মণিরামপুর|Manirampur
+..শার্শা|Sharsha
+..বেনাপোল পোর্ট|Benapole Port|Benapole
+.ঝিনাইদহ|Jhenaidah|Jhenaidaha
+..হরিণাকুন্ডু|Harinakundu|Harinakunda
+..ঝিনাইদহ সদর|Jhenaidah Sadar|Jhenaidaha Sadar
+..কালীগঞ্জ|Kaliganj
+..কোটচাঁদপুর|Kotchandpur
+..মহেশপুর|Maheshpur|Moheshpur
+..শৈলকুপা|Shailkupa
+.খুলনা|Khulna
+..খুলনা শহর|Khulna City
+...সোনাডাঙ্গা|Sonadanga
+...নিরালা|Nirala
+...গল্লামারী|Gollamari
+...বয়রা|Boyra
+...খালিশপুর|Khalishpur
+...দৌলতপুর|Daulatpur
+...শিববাড়ী মোড়|Shibbari Mor
+...ময়লাপোতা|Moylapota
+...টুটপাড়া|Tutpara
+...মুজগুন্নী|Mujgunni
+...ফুলবাড়ীগেট|Fulbarigate
+...রয়্যাল মোড়|Royal Mor
+...বসুপাড়া|Basupara
+...খানজাহান আলী|Khan Jahan Ali
+...লবণচরা|Labanchara
+...হরিণটানা|Harintana
+...আড়ংঘাটা|Aranghata
+..বটিয়াঘাটা|Batiaghata|Botiaghata
+..দাকোপ|Dacope
+..দিঘলিয়া|Dighalia|Digholia
+..ডুমুরিয়া|Dumuria
+..কয়রা|Koyra
+..পাইকগাছা|Paikgachha|Paikgasa
+..ফুলতলা|Phultala|Fultola
+..রূপসা|Rupsa|Rupsha
+..তেরখাদা|Terokhada
+.কুষ্টিয়া|Kushtia
+..ভেড়ামারা|Bheramara
+..দৌলতপুর|Daulatpur
+..খোকসা|Khoksa
+..কুমারখালী|Kumarkhali
+..কুষ্টিয়া সদর|Kushtia Sadar
+..মিরপুর|Mirpur
+..ইসলামী বিশ্ববিদ্যালয়|Islamic University
+.মাগুরা|Magura
+..মাগুরা সদর|Magura Sadar
+..মহম্মদপুর|Mohammadpur
+..শালিখা|Shalikha
+..শ্রীপুর|Sreepur
+.মেহেরপুর|Meherpur
+..গাংনী|Gangni
+..মেহেরপুর সদর|Meherpur Sadar
+..মুজিবনগর|Mujibnagar
+.নড়াইল|Narail
+..কালিয়া|Kalia
+..লোহাগড়া|Lohagara
+..নড়াইল সদর|Narail Sadar
+..নড়াগাতী|Naragati
+.সাতক্ষীরা|Satkhira
+..আশাশুনি|Ashashuni|Assasuni
+..দেবহাটা|Debhata
+..কলারোয়া|Kalaroa
+..কালিগঞ্জ|Kaliganj|কালীগঞ্জ
+..সাতক্ষীরা সদর|Satkhira Sadar
+..শ্যামনগর|Shyamnagar
+..তালা|Tala
+..পাটকেলঘাটা|Patkelghata
+ময়মনসিংহ|Mymensingh|Maimansingh
+.জামালপুর|Jamalpur
+..বকশীগঞ্জ|Bakshiganj|Baksiganj|Bokshiganj
+..দেওয়ানগঞ্জ|Dewanganj|Dewangonj
+..ইসলামপুর|Islampur
+..জামালপুর সদর|Jamalpur Sadar
+..মাদারগঞ্জ|Madarganj
+..মেলান্দহ|Melandaha|Melandah
+..সরিষাবাড়ী|Sarishabari
+.ময়মনসিংহ|Mymensingh|Maimansingh
+..ময়মনসিংহ শহর|Mymensingh City
+...গাঙ্গিনারপাড়|Ganginarpar
+...চরপাড়া|Charpara
+...টাউন হল|Town Hall
+...কাঁচিঝুলি|Kachijhuli
+...জিলা স্কুল মোড়|Zilla School Mor
+...মাসকান্দা|Maskanda
+...কেওয়াটখালী|Kewatkhali
+...সানকিপাড়া|Sankipara
+...নতুন বাজার|Notun Bazar
+...কৃষি বিশ্ববিদ্যালয় এলাকা|Agricultural University Area
+...আকুয়া|Akua
+...ব্রিজ মোড়|Bridge Mor
+..ভালুকা|Bhaluka
+..ধোবাউড়া|Dhobaura
+..ফুলবাড়ীয়া|Fulbaria
+..ফুলপুর|Fulpur|Phulpur
+..গফরগাঁও|Gafargaon
+..গৌরীপুর|Gouripur
+..হালুয়াঘাট|Haluaghat
+..ঈশ্বরগঞ্জ|Ishwarganj|Iswarganj
+..মুক্তাগাছা|Muktagachha|Muktagacha
+..ময়মনসিংহ সদর|Mymensingh Sadar|Maimansingh Sadar
+..নান্দাইল|Nandail
+..দক্ষিণ গফরগাঁও|South Gafargaon|Dakshin Gafargaon|Gafargaon South
+..তারাকান্দা|Tarakanda
+..ত্রিশাল|Trishal
+.নেত্রকোণা|Netrokona|Netrakona|নেত্রকোনা
+..আটপাড়া|Atpara
+..বারহাট্টা|Barhatta
+..দুর্গাপুর|Durgapur
+..কলমাকান্দা|Kalmakanda
+..কেন্দুয়া|Kendua
+..খালিয়াজুরী|Khaliajuri|খালিয়াজুড়ি
+..মদন|Madan
+..মোহনগঞ্জ|Mohanganj|Mohongonj
+..নেত্রকোণা সদর|Netrokona Sadar|Netrakona Sadar
+..পূর্বধলা|Purbadhala
+.শেরপুর|Sherpur
+..ঝিনাইগাতী|Jhenaigati
+..নকলা|Nakla|Nokla
+..নালিতাবাড়ী|Nalitabari
+..শেরপুর সদর|Sherpur Sadar
+..শ্রীবরদী|Sreebardi|Sreebordi
+রাজশাহী|Rajshahi
+.বগুড়া|Bogura|Bogra
+..বগুড়া শহর|Bogura City
+...সাতমাথা|Satmatha
+...জলেশ্বরীতলা|Jaleshwaritola
+...ঠনঠনিয়া|Thanthania
+...সূত্রাপুর|Sutrapur
+...মালতীনগর|Maltinagar
+...সেউজগাড়ী|Seujgari
+...ফুলতলা|Fultola
+...বনানী|Banani
+...উপশহর|Uposhohor
+...চারমাথা|Charmatha
+..আদমদিঘি|Adamdighi|আদমদীঘি
+..বগুড়া সদর|Bogura Sadar|Bogra Sadar
+..ধুনট|Dhunat|Dhunot
+..দুপচাঁচিয়া|Dupchachia|Dhupchanchia|দুপচাচিঁয়া|Dupchanchia
+..গাবতলী|Gabtali
+..কাহালু|Kahaloo
+..মোকামতলা|Mokamtola|Mokamtala
+..নন্দীগ্রাম|Nandigram|নন্দিগ্রাম|Nondigram
+..সারিয়াকান্দি|Sariakandi|Shariakandi
+..শাজাহানপুর|Shajahanpur
+..শেরপুর|Sherpur
+..শিবগঞ্জ|Shibganj
+..সোনাতলা|Sonatala
+.চাঁপাইনবাবগঞ্জ|Chapai Nawabganj|Chapainawabganj|Nawabganj|চাঁপাই নবাবগঞ্জ
+..ভোলাহাট|Bholahat
+..চাঁপাইনবাবগঞ্জ সদর|Chapai Nawabganj Sadar|Nawabganj Sadar
+..গোমস্তাপুর|Gomastapur|Gomostapur
+..নাচোল|Nachole|Nachol
+..শিবগঞ্জ|Shibganj
+.জয়পুরহাট|Joypurhat|Jaipurhat
+..আক্কেলপুর|Akkelpur
+..জয়পুরহাট সদর|Joypurhat Sadar|Jaipurhat Sadar
+..কালাই|Kalai
+..ক্ষেতলাল|Khetlal
+..পাঁচবিবি|Panchbibi
+.নওগাঁ|Naogaon
+..আত্রাই|Atrai
+..বদলগাছী|Badalgachhi|Badalgachi
+..ধামইরহাট|Dhamoirhat
+..মহাদেবপুর|Mahadebpur|Mohadevpur
+..মান্দা|Manda
+..নওগাঁ সদর|Naogaon Sadar
+..নিয়ামতপুর|Niamatpur
+..পত্নীতলা|Patnitala|পত্নিতলা
+..পোরশা|Porsha
+..রাণীনগর|Raninagar
+..সাপাহার|Sapahar
+.নাটোর|Natore
+..বাগাতিপাড়া|Bagatipara
+..বড়াইগ্রাম|Baraigram
+..গুরুদাসপুর|Gurudaspur
+..লালপুর|Lalpur
+..নলডাঙ্গা|Naldanga
+..নাটোর সদর|Natore Sadar
+..সিংড়া|Singra
+.পাবনা|Pabna
+..আটঘরিয়া|Atgharia|Atghoria
+..বেড়া|Bera
+..ভাঙ্গুড়া|Bhangura
+..চাটমোহর|Chatmohar
+..ফরিদপুর|Faridpur
+..ঈশ্বরদী|Ishwardi|Ishurdi
+..পাবনা সদর|Pabna Sadar
+..সাঁথিয়া|Santhia
+..সুজানগর|Sujanagar
+..আমিনপুর|Aminpur
+..আতাইকুলা|Ataikula
+.রাজশাহী|Rajshahi
+..রাজশাহী শহর|Rajshahi City
+...সাহেব বাজার|Shaheb Bazar
+...লক্ষ্মীপুর মোড়|Laxmipur Mor
+...কাজলা|Kazla
+...বিনোদপুর|Binodpur
+...তালাইমারী|Talaimari
+...উপশহর|Uposhohor
+...পদ্মা আবাসিক|Padma Residential Area
+...ভদ্রা|Bhadra
+...কাদিরগঞ্জ|Kadirganj
+...হেতেমখাঁ|Hetem Khan
+...রাজপাড়া|Rajpara
+...বোয়ালিয়া|Boalia
+...মতিহার|Motihar
+...চন্দ্রিমা|Chandrima
+...শাহমখদুম|Shah Makhdum
+...নওদাপাড়া|Nowdapara
+...কাশিয়াডাঙ্গা|Kashiadanga
+...কাটাখালী|Katakhali
+...বেলপুকুর|Belpukur
+...দামকুড়া|Damkura
+...কর্ণহার|Karnahar
+..বাঘা|Bagha
+..বাগমারা|Bagmara
+..চারঘাট|Charghat
+..দুর্গাপুর|Durgapur
+..গোদাগাড়ী|Godagari
+..মোহনপুর|Mohanpur|Mohonpur
+..পবা|Paba
+..পুঠিয়া|Puthia
+..তানোর|Tanore
+.সিরাজগঞ্জ|Sirajganj|Sirajgonj
+..বেলকুচি|Belkuchi
+..চৌহালি|Chouhali|Chauhali|চৌহালী
+..কামারখন্দ|Kamarkhanda|Kamarkhand
+..কাজীপুর|Kazipur|কাজিপুর
+..রায়গঞ্জ|Rayganj|Raiganj|Raigonj
+..শাহজাদপুর|Shahjadpur
+..সিরাজগঞ্জ সদর|Sirajganj Sadar|Sirajgonj Sadar
+..তাড়াশ|Tarash
+..উল্লাপাড়া|Ullapara|Ullahpara
+..এনায়েতপুর|Enayetpur
+..যমুনা সেতু পশ্চিম|Jamuna Setu West|Jamuna Setu Paschim
+..সলঙ্গা|Salanga
+রংপুর|Rangpur
+.দিনাজপুর|Dinajpur
+..বিরামপুর|Birampur
+..বীরগঞ্জ|Birganj
+..বিরল|Birol|Biral
+..বোচাগঞ্জ|Bochaganj
+..চিরিরবন্দর|Chirirbandar
+..দিনাজপুর সদর|Dinajpur Sadar
+..ফুলবাড়ী|Fulbari
+..ঘোড়াঘাট|Ghoraghat
+..হাকিমপুর|Hakimpur
+..কাহারোল|Kaharole|Kaharol
+..খানসামা|Khansama
+..নবাবগঞ্জ|Nababganj|Nawabganj
+..পার্বতীপুর|Parbatipur
+.গাইবান্ধা|Gaibandha
+..ফুলছড়ি|Fulchhari|Phulchhari|Phulchari
+..গাইবান্ধা সদর|Gaibandha Sadar
+..গোবিন্দগঞ্জ|Gobindaganj
+..পলাশবাড়ী|Palashbari
+..সাদুল্লাপুর|Sadullapur
+..সাঘাটা|Saghata
+..সুন্দরগঞ্জ|Sundarganj
+.কুড়িগ্রাম|Kurigram
+..ভূরুঙ্গামারী|Bhurungamari|ভুরুঙ্গামারী
+..চর রাজিবপুর|Char Rajibpur|Rajibpur
+..চিলমারী|Chilmari
+..কুড়িগ্রাম সদর|Kurigram Sadar
+..নাগেশ্বরী|Nageshwari
+..ফুলবাড়ী|Phulbari
+..রাজারহাট|Rajarhat
+..রৌমারী|Roumari|Rowmari
+..উলিপুর|Ulipur
+..ঢুষমারা|Dhushmara
+..কচাকাটা|Kachakata
+.লালমনিরহাট|Lalmonirhat
+..আদিতমারী|Aditmari
+..হাতীবান্ধা|Hatibandha
+..কালীগঞ্জ|Kaliganj
+..লালমনিরহাট সদর|Lalmonirhat Sadar
+..পাটগ্রাম|Patgram
+.নীলফামারী|Nilphamari
+..ডিমলা|Dimla
+..ডোমার|Domar
+..জলঢাকা|Jaldhaka
+..কিশোরগঞ্জ|Kishoreganj|Kishorganj
+..নীলফামারী সদর|Nilphamari Sadar
+..সৈয়দপুর|Saidpur|Syedpur
+.পঞ্চগড়|Panchagarh|Panchagar
+..আটোয়ারী|Atowari|Atwari
+..বোদা|Boda
+..দেবীগঞ্জ|Debiganj
+..পঞ্চগড় সদর|Panchagarh Sadar|Panchagar Sadar
+..তেঁতুলিয়া|Tentulia|Tetulia|তেতুলিয়া
+.রংপুর|Rangpur
+..রংপুর শহর|Rangpur City
+...জাহাজ কোম্পানি মোড়|Jahaj Company Mor
+...ধাপ|Dhap
+...মেডিকেল মোড়|Medical Mor
+...শাপলা চত্বর|Shapla Chattar
+...লালবাগ|Lalbag
+...মডার্ন মোড়|Modern Mor
+...পার্কের মোড়|Parker Mor
+...মাহিগঞ্জ|Mahiganj
+...তাজহাট|Tajhat
+...হারাগাছ|Haragach
+...হাজিরহাট|Hazirhat
+...পরশুরাম|Parshuram
+...মুন্সিপাড়া|Munshipara
+..বদরগঞ্জ|Badarganj|Badargonj
+..গংগাচড়া|Gangachara
+..কাউনিয়া|Kaunia
+..মিঠাপুকুর|Mithapukur
+..পীরগাছা|Pirgachha|Pirgacha
+..পীরগঞ্জ|Pirganj|Pirgonj
+..রংপুর সদর|Rangpur Sadar
+..তারাগঞ্জ|Taraganj|Taragonj
+.ঠাকুরগাঁও|Thakurgaon
+..বালিয়াডাঙ্গী|Baliadangi
+..ভূল্লী|Bhulli|Bhully
+..হরিপুর|Haripur
+..পীরগঞ্জ|Pirganj
+..রাণীশংকৈল|Ranishankail|Ranisankail
+..রুহিয়া|Ruhia|রূহিয়া
+..ঠাকুরগাঁও সদর|Thakurgaon Sadar
+সিলেট|Sylhet|Shylet|Silet
+.হবিগঞ্জ|Habiganj
+..আজমিরীগঞ্জ|Ajmiriganj
+..বাহুবল|Bahubal
+..বানিয়াচং|Baniachong
+..চুনারুঘাট|Chunarughat
+..হবিগঞ্জ সদর|Habiganj Sadar
+..লাখাই|Lakhai
+..মাধবপুর|Madhabpur
+..নবীগঞ্জ|Nabiganj
+..শায়েস্তাগঞ্জ|Shayestaganj
+.মৌলভীবাজার|Moulvibazar|Moulvi Bazar|Maulvibazar
+..বড়লেখা|Baralekha|Barlekha
+..জুড়ী|Juri
+..কমলগঞ্জ|Kamalganj|Kamolganj
+..কুলাউড়া|Kulaura
+..মৌলভীবাজার সদর|Moulvibazar Sadar|Maulvibazar Sadar
+..রাজনগর|Rajnagar
+..শ্রীমঙ্গল|Sreemangal
+.সুনামগঞ্জ|Sunamganj
+..বিশ্বম্ভরপুর|Bishwambharpur|Bishwamvarpur|Bishwambarpur
+..ছাতক|Chhatak
+..দিরাই|Derai
+..ধর্মপাশা|Dharmapasha
+..দোয়ারাবাজার|Dowarabazar
+..জগন্নাথপুর|Jagannathpur
+..জামালগঞ্জ|Jamalganj
+..মধ্যনগর|Madhyanagar
+..শাল্লা|Shalla
+..শান্তিগঞ্জ|Shantiganj
+..সুনামগঞ্জ সদর|Sunamganj Sadar
+..তাহিরপুর|Tahirpur
+.সিলেট|Sylhet|Shylet|Silet
+..সিলেট শহর|Sylhet City
+...আম্বরখানা|Amberkhana
+...জিন্দাবাজার|Zindabazar
+...বন্দর বাজার|Bandar Bazar
+...চৌহাট্টা|Chowhatta
+...মিরাবাজার|Mirabazar
+...শিবগঞ্জ|Shibganj
+...টিলাগড়|Tilagarh
+...শাহজালাল উপশহর|Shahjalal Uposhohor
+...সুবিদবাজার|Subidbazar
+...পাঠানটুলা|Pathantula
+...লামাবাজার|Lamabazar
+...মদিনা মার্কেট|Modina Market
+...আখালিয়া|Akhalia
+...দরগাহ গেট|Dargah Gate
+...কুমারপাড়া|Kumarpara
+...হাউজিং এস্টেট|Housing Estate
+...জালালাবাদ|Jalalabad
+...শাহপরাণ|Shah Paran
+...মোগলাবাজার|Moglabazar
+...বিমানবন্দর|Airport
+..বালাগঞ্জ|Balaganj
+..বিয়ানীবাজার|Beanibazar
+..বিশ্বনাথ|Bishwanath
+..কোম্পানীগঞ্জ|Companiganj
+..দক্ষিণ সুরমা|Dakshin Surma|Dakkhin Surma|South Surma
+..ফেঞ্চুগঞ্জ|Fenchuganj
+..গোলাপগঞ্জ|Golapganj
+..গোয়াইনঘাট|Gowainghat
+..জৈন্তাপুর|Jaintapur|Jaintiapur
+..কানাইঘাট|Kanaighat
+..ওসমানীনগর|Osmaninagar
+..সিলেট সদর|Sylhet Sadar|Shylet Sadar|Silet Sadar
+..জকিগঞ্জ|Zakiganj
