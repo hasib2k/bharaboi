@@ -50,12 +50,12 @@
     const dl = el('dl', null, 'box'), line = (a, b) => { if (!b) return; const d = el('div'); d.append(el('dt', a), el('dd', b)); dl.append(d); };
     const [Y, M, D] = String(x.d).split('-').map(Number), now = new Date(Date.now() + 216e5).toISOString().slice(0, 10), lived = ['home', 'room', 'sublet', 'seat'].includes(x.k), f = Math.round(Number(x.f)) || 0;
     line(tr('খালি', 'Available'), String(x.d) <= now ? tr('এখনই', 'Now') : tr(`${bn(D)} ${MON[M - 1]} ${bn(Y)} থেকে`, `From ${x.d}`));
-    if (lived) line(tr('কাকে দেবেন', 'For'), [own(WHO, x.w), own(SEX, x.x)].filter(Boolean).join(', '));
+    if (lived) line(tr('যাঁদের জন্য', 'For'), [own(WHO, x.w), own(SEX, x.x)].filter(Boolean).join(', '));
     line(tr('তলা', 'Floor'), f <= 0 ? tr('নিচতলা', 'Ground floor') : tr(`${bn(f)} তলা`, `Floor ${f}`));
     line(tr('পানি, গ্যাস, সার্ভিস', 'Water, gas, service'), charge ? tr(`${tk(charge)} টাকা`, `Tk ${tk(charge)}`) : tr('জেনে নিন', 'Ask'));
     const m = int(x.m, 24); line(tr('অগ্রিম', 'Advance'), m ? tr(`${bn(m)} মাসের ভাড়া`, `${m} month${m > 1 ? 's' : ''} of rent`) : tr('লাগবে না', 'None'));
     line(tr('সুবিধা', 'Features'), [x.u === true && tr('আসবাবসহ', 'Furnished'), ...(Array.isArray(x.e) ? x.e.map((k) => own(PERK, k)) : [])].filter(Boolean).join(', '));
-    line(tr('নাম', 'Name'), cut(x.n, 80)); box.append(dl);
+    box.append(dl);
     if (x.a) box.append(el('p', cut(x.a, 300), 'about'));
     const store = 'https://play.google.com/store/apps/details?id=com.bharaboi.app', go = el('a', tr('নম্বর নিতে অ্যাপে খুলুন', 'Open in the app for the number'), 'b go');
     go.href = /Android/i.test(navigator.userAgent) ? `intent://ad/${id}#Intent;scheme=bharaboi;package=com.bharaboi.app;S.browser_fallback_url=${encodeURIComponent(store)};end` : store;
