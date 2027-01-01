@@ -49,6 +49,7 @@
     const h = el('h1', tr('', 'Tk ') + tk(rent) + ' '); h.append(el('small', tr('টাকা, মাসে', 'a month'))); box.append(h, el('p', [kind, ...title].join(', '), 't'), el('p', where, 'w'));
     const dl = el('dl', null, 'box'), line = (a, b) => { if (!b) return; const d = el('div'); d.append(el('dt', a), el('dd', b)); dl.append(d); };
     const [Y, M, D] = String(x.d).split('-').map(Number), now = new Date(Date.now() + 216e5).toISOString().slice(0, 10), lived = ['home', 'room', 'sublet', 'seat'].includes(x.k), f = Math.round(Number(x.f)) || 0;
+    if (x.v === 'leave' || x.v === 'mate') line(tr('দিয়েছেন', 'Posted by'), x.v === 'mate' ? tr('ভাড়াটিয়া, সঙ্গে থাকার কাউকে খুঁজছেন', 'A tenant looking for someone to share with') : tr('বর্তমান ভাড়াটিয়া, বাসা ছাড়ছেন', 'The current tenant, moving out'));
     line(tr('খালি', 'Available'), String(x.d) <= now ? tr('এখনই', 'Now') : tr(`${bn(D)} ${MON[M - 1]} ${bn(Y)} থেকে`, `From ${x.d}`));
     if (lived) line(tr('যাঁদের জন্য', 'For'), [own(WHO, x.w), own(SEX, x.x)].filter(Boolean).join(', '));
     line(tr('তলা', 'Floor'), f <= 0 ? tr('নিচতলা', 'Ground floor') : tr(`${bn(f)} তলা`, `Floor ${f}`));
