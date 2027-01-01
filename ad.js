@@ -58,6 +58,7 @@
     box.append(dl);
     if (x.a) box.append(el('p', cut(x.a, 300), 'about'));
     const store = 'https://play.google.com/store/apps/details?id=com.bharaboi.app', go = el('a', tr('নম্বর নিতে অ্যাপে খুলুন', 'Open in the app for the number'), 'b go');
+    const logo = new Image(34, 34); logo.src = 'icon.png'; logo.alt = ''; go.prepend(logo);
     go.href = /Android/i.test(navigator.userAgent) ? `intent://ad/${id}#Intent;scheme=bharaboi;package=com.bharaboi.app;S.browser_fallback_url=${encodeURIComponent(store)};end` : store;
     box.append(go, el('p', tr('ফোন নম্বর আর WhatsApp ভাড়াবই অ্যাপে পাবেন, লগইন লাগে না। অ্যাপ না থাকলে নামিয়ে এই লিংকে আবার চাপুন।', 'The phone number and WhatsApp are in the BharaBoi app, no sign-in needed. If you do not have it, install it and tap this link again.'), 'n'));
     $('wait').hidden = true; box.hidden = false; document.title = `${tk(rent)} ${tr('টাকা', 'Tk')}, ${where}`;
