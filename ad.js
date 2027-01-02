@@ -50,10 +50,13 @@
     const dl = el('dl', null, 'box'), line = (a, b) => { if (!b) return; const d = el('div'); d.append(el('dt', a), el('dd', b)); dl.append(d); };
     const [Y, M, D] = String(x.d).split('-').map(Number), now = new Date(Date.now() + 216e5).toISOString().slice(0, 10), lived = ['home', 'room', 'sublet', 'seat'].includes(x.k), f = Math.round(Number(x.f)) || 0;
     if (x.v === 'leave' || x.v === 'mate') line(tr('দিয়েছেন', 'Posted by'), x.v === 'mate' ? tr('ভাড়াটিয়া, সঙ্গে থাকার কাউকে খুঁজছেন', 'A tenant looking for someone to share with') : tr('বর্তমান ভাড়াটিয়া, বাসা ছাড়ছেন', 'The current tenant, moving out'));
+    const by = own({ kin: ['মালিকের পরিবার', "The owner's family"], care: ['কেয়ারটেকার', 'The caretaker'], agent: ['মাধ্যম', 'An agent'] }, x.v);
+    if (by) line(tr('দিয়েছেন', 'Posted by'), by);
+    if (x.v === 'agent') line(tr('মাধ্যমের ফি', 'Agent fee'), int(x.q, 999999999) ? tr(`${tk(int(x.q, 999999999))} টাকা`, `Tk ${tk(int(x.q, 999999999))}`) : tr('নেবেন না বলেছেন', 'None, they say'));
     line(tr('খালি', 'Available'), String(x.d) <= now ? tr('এখনই', 'Now') : tr(`${bn(D)} ${MON[M - 1]} ${bn(Y)} থেকে`, `From ${x.d}`));
     if (lived) line(tr('যাঁদের জন্য', 'For'), [own(WHO, x.w), own(SEX, x.x)].filter(Boolean).join(', '));
     line(tr('তলা', 'Floor'), f <= 0 ? tr('নিচতলা', 'Ground floor') : tr(`${bn(f)} তলা`, `Floor ${f}`));
-    line(tr('পানি, গ্যাস, সার্ভিস', 'Water, gas, service'), charge ? tr(`${tk(charge)} টাকা`, `Tk ${tk(charge)}`) : tr('জেনে নিন', 'Ask'));
+    line(tr('পানি, গ্যাস, সার্ভিস', 'Water, gas, service'), charge ? tr(`${tk(charge)} টাকা`, `Tk ${tk(charge)}`) : (x.j === true ? tr('আলাদা কিছু নেই', 'Nothing extra') : tr('জেনে নিন', 'Ask')));
     const m = int(x.m, 24); line(tr('অগ্রিম', 'Advance'), m ? tr(`${bn(m)} মাসের ভাড়া`, `${m} month${m > 1 ? 's' : ''} of rent`) : tr('লাগবে না', 'None'));
     line(tr('সুবিধা', 'Features'), [x.u === true && tr('আসবাবসহ', 'Furnished'), ...(Array.isArray(x.e) ? x.e.map((k) => own(PERK, k)) : [])].filter(Boolean).join(', '));
     box.append(dl);
